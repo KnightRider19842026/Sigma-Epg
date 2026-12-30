@@ -2,57 +2,6 @@
 <tv generator-info-name="CyprusEPG">
   <channel id="Sigma"><display-name>Sigma TV</display-name></channel>
   <channel id="ANT1"><display-name>ANT1 Cyprus</display-name></channel>
-  <programme channel="Sigma" start="20261229051000 +0300" stop="20261229055500 +0300">
-    <title>ΣΕ ΦΟΝΤΟ ΚΟΚΚΙΝΟ</title>
-  </programme>
-  <programme channel="Sigma" start="20261229055500 +0300" stop="20261229064000 +0300">
-    <title>ΣΕ ΦΟΝΤΟ ΚΟΚΚΙΝΟ</title>
-  </programme>
-  <programme channel="Sigma" start="20261229064000 +0300" stop="20261229090500 +0300">
-    <title>Πρωτοσέλιδο</title>
-  </programme>
-  <programme channel="Sigma" start="20261229090500 +0300" stop="20261229100000 +0300">
-    <title>ΗΡΘΕ ΚΙ ΕΔΕΣΕ</title>
-  </programme>
-  <programme channel="Sigma" start="20261229100000 +0300" stop="20261229110000 +0300">
-    <title>ΑΝΤΩΝΙΟΣ ΚΑΙ ΚΛΕΟΠΑΤΡΑ</title>
-  </programme>
-  <programme channel="Sigma" start="20261229110000 +0300" stop="20261229133000 +0300">
-    <title>Μεσημέρι και Κάτι</title>
-  </programme>
-  <programme channel="Sigma" start="20261229133000 +0300" stop="20261229135500 +0300">
-    <title>ΟΙΚΟΓΕΝΕΙΑ ΠΟΥΛΛΑΚΗ</title>
-  </programme>
-  <programme channel="Sigma" start="20261229135500 +0300" stop="20261229145500 +0300">
-    <title>HAPPY TRAVELLER</title>
-  </programme>
-  <programme channel="Sigma" start="20261229145500 +0300" stop="20261229181000 +0300">
-    <title>STUDIO ΣΤΙΣ 3</title>
-  </programme>
-  <programme channel="Sigma" start="20261229181000 +0300" stop="20261229190000 +0300">
-    <title>KITCHEN LAB</title>
-  </programme>
-  <programme channel="Sigma" start="20261229190000 +0300" stop="20261229200000 +0300">
-    <title>ΑΝΤΩΝΙΟΣ ΚΑΙ ΚΛΕΟΠΑΤΡΑ</title>
-  </programme>
-  <programme channel="Sigma" start="20261229200000 +0300" stop="20261229211000 +0300">
-    <title>Τομές στα Γεγονότα</title>
-  </programme>
-  <programme channel="Sigma" start="20261229211000 +0300" stop="20261229225000 +0300">
-    <title>BIG MOMMA'S HOUSE 2</title>
-  </programme>
-  <programme channel="Sigma" start="20261229225000 +0300" stop="20261230005000 +0300">
-    <title>MEGAN LEAVEY</title>
-  </programme>
-  <programme channel="Sigma" start="20261230005000 +0300" stop="20261230034000 +0300">
-    <title>STUDIO ΣΤΙΣ 3</title>
-  </programme>
-  <programme channel="Sigma" start="20261230034000 +0300" stop="20261230043500 +0300">
-    <title>ΓΑΛΑΤΕΙΑ</title>
-  </programme>
-  <programme channel="Sigma" start="20261230043500 +0300" stop="20261230055500 +0300">
-    <title>ΣΕ ΦΟΝΤΟ ΚΟΚΚΙΝΟ</title>
-  </programme>
   <programme channel="Sigma" start="20261230055500 +0300" stop="20261230064000 +0300">
     <title>ΣΕ ΦΟΝΤΟ ΚΟΚΚΙΝΟ</title>
   </programme>
@@ -152,29 +101,83 @@
   <programme channel="Sigma" start="20270101024500 +0300" stop="20270101052000 +0300">
     <title>STUDIO ΣΤΙΣ 3</title>
   </programme>
-  <programme channel="Sigma" start="20270101052000 +0300" stop="20270102051000 +0300">
+  <programme channel="Sigma" start="20270101052000 +0300" stop="20270101055500 +0300">
     <title>ΣΕ ΦΟΝΤΟ ΚΟΚΚΙΝΟ</title>
   </programme>
-  <programme channel="Sigma" start="20270102051000 +0300" stop="20270102055500 +0300">
+  <programme channel="Sigma" start="20270101055500 +0300" stop="20270101064000 +0300">
     <title>ΣΕ ΦΟΝΤΟ ΚΟΚΚΙΝΟ</title>
   </programme>
-  <programme channel="Sigma" start="20270102055500 +0300" stop="20270102064000 +0300">
-    <title>ΣΕ ΦΟΝΤΟ ΚΟΚΚΙΝΟ</title>
-  </programme>
-  <programme channel="Sigma" start="20270102064000 +0300" stop="20270102090500 +0300">
+  <programme channel="Sigma" start="20270101064000 +0300" stop="20270101090300 +0300">
     <title>Πρωτοσέλιδο</title>
   </programme>
-  <programme channel="Sigma" start="20270102090500 +0300" stop="20270102100000 +0300">
-    <title>ΗΡΘΕ ΚΙ ΕΔΕΣΕ</title>
+  <programme channel="Sigma" start="20270101090300 +0300" stop="20270101101000 +0300">
+    <title>Ήρθε κι έδεσε</title>
   </programme>
-  <programme channel="Sigma" start="20270102100000 +0300" stop="20270102110000 +0300">
+  <programme channel="Sigma" start="20270101101000 +0300" stop="20270101110000 +0300">
     <title>ΑΝΤΩΝΙΟΣ ΚΑΙ ΚΛΕΟΠΑΤΡΑ</title>
   </programme>
-  <programme channel="Sigma" start="20270102110000 +0300" stop="20270102133000 +0300">
+  <programme channel="Sigma" start="20270101110000 +0300" stop="20270101133000 +0300">
     <title>Μεσημέρι και Κάτι</title>
   </programme>
-  <programme channel="Sigma" start="20270102133000 +0300" stop="20270102135500 +0300">
+  <programme channel="Sigma" start="20270101133000 +0300" stop="20270101135500 +0300">
     <title>ΟΙΚΟΓΕΝΕΙΑ ΠΟΥΛΛΑΚΗ</title>
+  </programme>
+  <programme channel="Sigma" start="20270101135500 +0300" stop="20270101145500 +0300">
+    <title>HAPPY TRAVELLER</title>
+  </programme>
+  <programme channel="Sigma" start="20270101145500 +0300" stop="20270101181000 +0300">
+    <title>STUDIO ΣΤΙΣ 3</title>
+  </programme>
+  <programme channel="Sigma" start="20270101181000 +0300" stop="20270101190000 +0300">
+    <title>KITCHEN LAB</title>
+  </programme>
+  <programme channel="Sigma" start="20270101190000 +0300" stop="20270101200000 +0300">
+    <title>ΑΝΤΩΝΙΟΣ ΚΑΙ ΚΛΕΟΠΑΤΡΑ</title>
+  </programme>
+  <programme channel="Sigma" start="20270101200000 +0300" stop="20270101211000 +0300">
+    <title>Τομές στα Γεγονότα</title>
+  </programme>
+  <programme channel="Sigma" start="20270101211000 +0300" stop="20270101230000 +0300">
+    <title>MARLEY AND ME</title>
+  </programme>
+  <programme channel="Sigma" start="20270101230000 +0300" stop="20270102005500 +0300">
+    <title>WEDDING PLANNER</title>
+  </programme>
+  <programme channel="Sigma" start="20270102005500 +0300" stop="20270102034500 +0300">
+    <title>STUDIO ΣΤΙΣ 3</title>
+  </programme>
+  <programme channel="Sigma" start="20270102034500 +0300" stop="20270102042500 +0300">
+    <title>ΤΟΜΕΣ ΣΤΑ ΓΕΓΟΝΟΤΑ</title>
+  </programme>
+  <programme channel="Sigma" start="20270102042500 +0300" stop="20270102052500 +0300">
+    <title>ΓΑΛΑΤΕΙΑ</title>
+  </programme>
+  <programme channel="Sigma" start="20270102052500 +0300" stop="20270102061500 +0300">
+    <title>ΣΕ ΦΟΝΤΟ ΚΟΚΚΙΝΟ</title>
+  </programme>
+  <programme channel="Sigma" start="20270102061500 +0300" stop="20270102070000 +0300">
+    <title>ΣΕ ΦΟΝΤΟ ΚΟΚΚΙΝΟ</title>
+  </programme>
+  <programme channel="Sigma" start="20270102070000 +0300" stop="20270102075000 +0300">
+    <title>CS: ΑΗ ΒΑΣΙΛΗΣ</title>
+  </programme>
+  <programme channel="Sigma" start="20270102075000 +0300" stop="20270102084000 +0300">
+    <title>ΧΡΥΣΩΜΑΓΕΙΡΕΜΑΤΑ SEASON 2</title>
+  </programme>
+  <programme channel="Sigma" start="20270102084000 +0300" stop="20270102093000 +0300">
+    <title>ΧΡΥΣΩΜΑΓΕΙΡΕΜΑΤΑ SEASON 2</title>
+  </programme>
+  <programme channel="Sigma" start="20270102093000 +0300" stop="20270102101500 +0300">
+    <title>Η ΠΕΘΕΡΑ</title>
+  </programme>
+  <programme channel="Sigma" start="20270102101500 +0300" stop="20270102111000 +0300">
+    <title>ΑΝΤΩΝΙΟΣ ΚΑΙ ΚΛΕΟΠΑΤΡΑ</title>
+  </programme>
+  <programme channel="Sigma" start="20270102111000 +0300" stop="20270102123000 +0300">
+    <title>ΕΡΩΤΑΣ ΒΕΡΕΣΕ</title>
+  </programme>
+  <programme channel="Sigma" start="20270102123000 +0300" stop="20270102135500 +0300">
+    <title>GARFIELD</title>
   </programme>
   <programme channel="Sigma" start="20270102135500 +0300" stop="20270102145500 +0300">
     <title>HAPPY TRAVELLER</title>
@@ -191,121 +194,16 @@
   <programme channel="Sigma" start="20270102200000 +0300" stop="20270102211000 +0300">
     <title>Τομές στα Γεγονότα</title>
   </programme>
-  <programme channel="Sigma" start="20270102211000 +0300" stop="20270102225000 +0300">
-    <title>BIG MOMMA'S HOUSE 2</title>
-  </programme>
-  <programme channel="Sigma" start="20270102225000 +0300" stop="20270103005000 +0300">
-    <title>MEGAN LEAVEY</title>
-  </programme>
-  <programme channel="Sigma" start="20270103005000 +0300" stop="20270103034000 +0300">
-    <title>STUDIO ΣΤΙΣ 3</title>
-  </programme>
-  <programme channel="Sigma" start="20270103034000 +0300" stop="20270103043500 +0300">
-    <title>ΓΑΛΑΤΕΙΑ</title>
-  </programme>
-  <programme channel="Sigma" start="20270103043500 +0300" stop="20270103055500 +0300">
-    <title>ΣΕ ΦΟΝΤΟ ΚΟΚΚΙΝΟ</title>
-  </programme>
-  <programme channel="Sigma" start="20270103055500 +0300" stop="20270103064000 +0300">
-    <title>ΣΕ ΦΟΝΤΟ ΚΟΚΚΙΝΟ</title>
-  </programme>
-  <programme channel="Sigma" start="20270103064000 +0300" stop="20270103090300 +0300">
-    <title>Πρωτοσέλιδο</title>
-  </programme>
-  <programme channel="Sigma" start="20270103090300 +0300" stop="20270103101000 +0300">
-    <title>Ήρθε κι έδεσε</title>
-  </programme>
-  <programme channel="Sigma" start="20270103101000 +0300" stop="20270103110000 +0300">
-    <title>ΑΝΤΩΝΙΟΣ ΚΑΙ ΚΛΕΟΠΑΤΡΑ</title>
-  </programme>
-  <programme channel="Sigma" start="20270103110000 +0300" stop="20270103133000 +0300">
-    <title>Μεσημέρι και Κάτι</title>
-  </programme>
-  <programme channel="Sigma" start="20270103133000 +0300" stop="20270103135500 +0300">
-    <title>ΟΙΚΟΓΕΝΕΙΑ ΠΟΥΛΛΑΚΗ</title>
-  </programme>
-  <programme channel="Sigma" start="20270103135500 +0300" stop="20270103145500 +0300">
-    <title>HAPPY TRAVELLER</title>
-  </programme>
-  <programme channel="Sigma" start="20270103145500 +0300" stop="20270103181000 +0300">
-    <title>STUDIO ΣΤΙΣ 3</title>
-  </programme>
-  <programme channel="Sigma" start="20270103181000 +0300" stop="20270103190000 +0300">
-    <title>KITCHEN LAB</title>
-  </programme>
-  <programme channel="Sigma" start="20270103190000 +0300" stop="20270103200000 +0300">
-    <title>ΑΝΤΩΝΙΟΣ ΚΑΙ ΚΛΕΟΠΑΤΡΑ</title>
-  </programme>
-  <programme channel="Sigma" start="20270103200000 +0300" stop="20270103211000 +0300">
-    <title>Τομές στα Γεγονότα</title>
-  </programme>
-  <programme channel="Sigma" start="20270103211000 +0300" stop="20270103230000 +0300">
-    <title>MARLEY AND ME</title>
-  </programme>
-  <programme channel="Sigma" start="20270103230000 +0300" stop="20270104005500 +0300">
-    <title>WEDDING PLANNER</title>
-  </programme>
-  <programme channel="Sigma" start="20270104005500 +0300" stop="20270104034500 +0300">
-    <title>STUDIO ΣΤΙΣ 3</title>
-  </programme>
-  <programme channel="Sigma" start="20270104034500 +0300" stop="20270104042500 +0300">
-    <title>ΤΟΜΕΣ ΣΤΑ ΓΕΓΟΝΟΤΑ</title>
-  </programme>
-  <programme channel="Sigma" start="20270104042500 +0300" stop="20270104052500 +0300">
-    <title>ΓΑΛΑΤΕΙΑ</title>
-  </programme>
-  <programme channel="Sigma" start="20270104052500 +0300" stop="20270104061500 +0300">
-    <title>ΣΕ ΦΟΝΤΟ ΚΟΚΚΙΝΟ</title>
-  </programme>
-  <programme channel="Sigma" start="20270104061500 +0300" stop="20270104070000 +0300">
-    <title>ΣΕ ΦΟΝΤΟ ΚΟΚΚΙΝΟ</title>
-  </programme>
-  <programme channel="Sigma" start="20270104070000 +0300" stop="20270104075000 +0300">
-    <title>CS: ΑΗ ΒΑΣΙΛΗΣ</title>
-  </programme>
-  <programme channel="Sigma" start="20270104075000 +0300" stop="20270104084000 +0300">
-    <title>ΧΡΥΣΩΜΑΓΕΙΡΕΜΑΤΑ SEASON 2</title>
-  </programme>
-  <programme channel="Sigma" start="20270104084000 +0300" stop="20270104093000 +0300">
-    <title>ΧΡΥΣΩΜΑΓΕΙΡΕΜΑΤΑ SEASON 2</title>
-  </programme>
-  <programme channel="Sigma" start="20270104093000 +0300" stop="20270104101500 +0300">
-    <title>Η ΠΕΘΕΡΑ</title>
-  </programme>
-  <programme channel="Sigma" start="20270104101500 +0300" stop="20270104111000 +0300">
-    <title>ΑΝΤΩΝΙΟΣ ΚΑΙ ΚΛΕΟΠΑΤΡΑ</title>
-  </programme>
-  <programme channel="Sigma" start="20270104111000 +0300" stop="20270104123000 +0300">
-    <title>ΕΡΩΤΑΣ ΒΕΡΕΣΕ</title>
-  </programme>
-  <programme channel="Sigma" start="20270104123000 +0300" stop="20270104135500 +0300">
-    <title>GARFIELD</title>
-  </programme>
-  <programme channel="Sigma" start="20270104135500 +0300" stop="20270104145500 +0300">
-    <title>HAPPY TRAVELLER</title>
-  </programme>
-  <programme channel="Sigma" start="20270104145500 +0300" stop="20270104181000 +0300">
-    <title>STUDIO ΣΤΙΣ 3</title>
-  </programme>
-  <programme channel="Sigma" start="20270104181000 +0300" stop="20270104190000 +0300">
-    <title>KITCHEN LAB</title>
-  </programme>
-  <programme channel="Sigma" start="20270104190000 +0300" stop="20270104200000 +0300">
-    <title>ΑΝΤΩΝΙΟΣ ΚΑΙ ΚΛΕΟΠΑΤΡΑ</title>
-  </programme>
-  <programme channel="Sigma" start="20270104200000 +0300" stop="20270104211000 +0300">
-    <title>Τομές στα Γεγονότα</title>
-  </programme>
-  <programme channel="Sigma" start="20270104211000 +0300" stop="20270105013000 +0300">
+  <programme channel="Sigma" start="20270102211000 +0300" stop="20270103013000 +0300">
     <title>ΠΡΩΤΟΧΡΟΝΙΑ ΣΤΟ ΣΙΓΜΑ</title>
   </programme>
-  <programme channel="Sigma" start="20270105013000 +0300" stop="20270105024500 +0300">
+  <programme channel="Sigma" start="20270103013000 +0300" stop="20270103024500 +0300">
     <title>ΠΑΡΑΜΟΝΗ ΠΡΩΤΟΧΡΟΝΙΑΣ ΣΤΗΝ ΑΘΗΝΑ</title>
   </programme>
-  <programme channel="Sigma" start="20270105024500 +0300" stop="20270105052000 +0300">
+  <programme channel="Sigma" start="20270103024500 +0300" stop="20270103052000 +0300">
     <title>STUDIO ΣΤΙΣ 3</title>
   </programme>
-  <programme channel="Sigma" start="20270105052000 +0300" stop="20270105235959 +0300">
+  <programme channel="Sigma" start="20270103052000 +0300" stop="20270103235959 +0300">
     <title>ΣΕ ΦΟΝΤΟ ΚΟΚΚΙΝΟ</title>
   </programme>
 </tv>
