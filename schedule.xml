@@ -2,45 +2,6 @@
 <tv generator-info-name="CyprusEPG">
   <channel id="Sigma"><display-name>Sigma TV</display-name></channel>
   <channel id="ANT1"><display-name>ANT1 Cyprus</display-name></channel>
-  <programme channel="Sigma" start="20270101060500 +0300" stop="20270101064500 +0300">
-    <title>ΣΕ ΦΟΝΤΟ ΚΟΚΚΙΝΟ</title>
-  </programme>
-  <programme channel="Sigma" start="20270101064500 +0300" stop="20270101073000 +0300">
-    <title>CS: ΑΗ ΒΑΣΙΛΗΣ</title>
-  </programme>
-  <programme channel="Sigma" start="20270101073000 +0300" stop="20270101082000 +0300">
-    <title>ΧΡΥΣΩΜΑΓΕΙΡΕΜΑΤΑ SEASON 2</title>
-  </programme>
-  <programme channel="Sigma" start="20270101082000 +0300" stop="20270101100500 +0300">
-    <title>JACK AND THE BEANSTALK</title>
-  </programme>
-  <programme channel="Sigma" start="20270101100500 +0300" stop="20270101105000 +0300">
-    <title>ΑΝΤΩΝΙΟΣ ΚΑΙ ΚΛΕΟΠΑΤΡΑ</title>
-  </programme>
-  <programme channel="Sigma" start="20270101105000 +0300" stop="20270101153000 +0300">
-    <title>ΣΑΒΒΑΤΟ ΜΕ ΦΙΛΟΥΣ</title>
-  </programme>
-  <programme channel="Sigma" start="20270101153000 +0300" stop="20270101200000 +0300">
-    <title>ΠΡΩΤΟΧΡΟΝΙΑ ΣΤΟ ΣΙΓΜΑ</title>
-  </programme>
-  <programme channel="Sigma" start="20270101200000 +0300" stop="20270101211000 +0300">
-    <title>Τομές στα Γεγονότα</title>
-  </programme>
-  <programme channel="Sigma" start="20270101211000 +0300" stop="20270101232000 +0300">
-    <title>ΥΠΑΡΧΩ</title>
-  </programme>
-  <programme channel="Sigma" start="20270101232000 +0300" stop="20270102011000 +0300">
-    <title>Ο ΘΗΣΑΥΡΟΣ</title>
-  </programme>
-  <programme channel="Sigma" start="20270102011000 +0300" stop="20270102020000 +0300">
-    <title>HAPPY TRAVELLER</title>
-  </programme>
-  <programme channel="Sigma" start="20270102020000 +0300" stop="20270102042000 +0300">
-    <title>ΤΟ ΣΤΕΚΙ ΤΗΣ ΠΑΡΕΑΣ</title>
-  </programme>
-  <programme channel="Sigma" start="20270102042000 +0300" stop="20270102051500 +0300">
-    <title>ΓΑΛΑΤΕΙΑ</title>
-  </programme>
   <programme channel="Sigma" start="20270102051500 +0300" stop="20270102060000 +0300">
     <title>ΣΕ ΦΟΝΤΟ ΚΟΚΚΙΝΟ</title>
   </programme>
@@ -299,47 +260,8 @@
   <programme channel="Sigma" start="20270107044500 +0300" stop="20270107052500 +0300">
     <title>ΣΕ ΦΟΝΤΟ ΚΟΚΚΙΝΟ</title>
   </programme>
-  <programme channel="Sigma" start="20270107052500 +0300" stop="20270107060500 +0300">
+  <programme channel="Sigma" start="20270107052500 +0300" stop="20270108051500 +0300">
     <title>ΣΕ ΦΟΝΤΟ ΚΟΚΚΙΝΟ</title>
-  </programme>
-  <programme channel="Sigma" start="20270107060500 +0300" stop="20270107064500 +0300">
-    <title>ΣΕ ΦΟΝΤΟ ΚΟΚΚΙΝΟ</title>
-  </programme>
-  <programme channel="Sigma" start="20270107064500 +0300" stop="20270107073000 +0300">
-    <title>CS: ΑΗ ΒΑΣΙΛΗΣ</title>
-  </programme>
-  <programme channel="Sigma" start="20270107073000 +0300" stop="20270107082000 +0300">
-    <title>ΧΡΥΣΩΜΑΓΕΙΡΕΜΑΤΑ SEASON 2</title>
-  </programme>
-  <programme channel="Sigma" start="20270107082000 +0300" stop="20270107100500 +0300">
-    <title>JACK AND THE BEANSTALK</title>
-  </programme>
-  <programme channel="Sigma" start="20270107100500 +0300" stop="20270107105000 +0300">
-    <title>ΑΝΤΩΝΙΟΣ ΚΑΙ ΚΛΕΟΠΑΤΡΑ</title>
-  </programme>
-  <programme channel="Sigma" start="20270107105000 +0300" stop="20270107153000 +0300">
-    <title>ΣΑΒΒΑΤΟ ΜΕ ΦΙΛΟΥΣ</title>
-  </programme>
-  <programme channel="Sigma" start="20270107153000 +0300" stop="20270107200000 +0300">
-    <title>ΠΡΩΤΟΧΡΟΝΙΑ ΣΤΟ ΣΙΓΜΑ</title>
-  </programme>
-  <programme channel="Sigma" start="20270107200000 +0300" stop="20270107211000 +0300">
-    <title>Τομές στα Γεγονότα</title>
-  </programme>
-  <programme channel="Sigma" start="20270107211000 +0300" stop="20270107232000 +0300">
-    <title>ΥΠΑΡΧΩ</title>
-  </programme>
-  <programme channel="Sigma" start="20270107232000 +0300" stop="20270108011000 +0300">
-    <title>Ο ΘΗΣΑΥΡΟΣ</title>
-  </programme>
-  <programme channel="Sigma" start="20270108011000 +0300" stop="20270108020000 +0300">
-    <title>HAPPY TRAVELLER</title>
-  </programme>
-  <programme channel="Sigma" start="20270108020000 +0300" stop="20270108042000 +0300">
-    <title>ΤΟ ΣΤΕΚΙ ΤΗΣ ΠΑΡΕΑΣ</title>
-  </programme>
-  <programme channel="Sigma" start="20270108042000 +0300" stop="20270108051500 +0300">
-    <title>ΓΑΛΑΤΕΙΑ</title>
   </programme>
   <programme channel="Sigma" start="20270108051500 +0300" stop="20270108060000 +0300">
     <title>ΣΕ ΦΟΝΤΟ ΚΟΚΚΙΝΟ</title>
